@@ -38,7 +38,7 @@ In the map template, this is the order of the layer to be shown from the topmost
 3. Raster population
 
 ## Realtime Flood
-The data used by the Ash Realtime are:
+The data used by the Flood Realtime are:
 1. Hazard: Flood data from PetaBencana api
 2. Exposure data:
 
