@@ -5,13 +5,11 @@ The data used by the Ash Realtime are:
 1. Hazard: Uploaded by user
 2. Exposure data:
 
-   a. Place Data
+   a. Place Data and Airport Data (common\Exposure\IDN_Airport_Place_Joined.shp)
 
-   b. Airport Data 
+   b. Raster Population data (common\Exposure\WorldPop_200m.tif)
 
-   c. Raster Population data
-
-   d. Landcover data
+   c. Landcover data (ash\Exposure\IDN_Landcover_250K_WGS84.shp)
 
 3. Aggregation: not used
 
