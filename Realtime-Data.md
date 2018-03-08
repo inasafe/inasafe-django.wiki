@@ -5,7 +5,7 @@ The data used by the Ash Realtime are:
 1. Hazard: Uploaded by user
 2. Exposure data:
 
-   a. Place Data and Airport Data (_common\Exposure\IDN_Airport_Place_Merged.shp_) (to be confirmed)
+   a. Place Data and Airport Data (_common\exposure\idn_places_wgs84.shp_) (to be confirmed)
 
    b. Raster Population data (_common\Exposure\WorldPop_200m.tif_)
 
@@ -24,7 +24,7 @@ The data used by the Earthquake Realtime are:
 1. Hazard: Earthquake data from BMKG automatic connection
 2. Exposure data:
 
-   a. Place Data (_common\Exposure\IDN_Airport_Place_Merged.shp_) (to be confirmed). Eventhough the layer also contain airport information, it will be filtered in the templating side.
+   a. Place Data (_common\exposure\idn_places_wgs84.shp_) (to be confirmed). Even though the layer also contains airport information, it will be filtered out on the template.
 
    b. Raster Population data (_common\Exposure\WorldPop_200m.tif_)
 
