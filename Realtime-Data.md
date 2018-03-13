@@ -44,7 +44,7 @@ Information in map report sorted by order from the topmost layer:
 | ----------- | --------------- | --------------- | 
 | City Point |  _/common/exposure/idn_places_wgs84.shp_ | This layer shows the place information |
 | MMI contour | converted from analysis | This layer shows the grid MMI converted from the analysis result |
-| District administration boundary | _	/common/context/idn_admin_boundaries_wgs84.shp_ | This layer shows the Jakarta district administration boundaries |
+| District administration boundary | _	/common/context/idn_admin_boundaries_wgs84.shp_ | This layer shows the Indonesian district administration boundaries |
 | Population Layer | _/common/exposure/idn_population_200m_wgs84.tif_ | This layer shows the Indonesian population |
 
 
